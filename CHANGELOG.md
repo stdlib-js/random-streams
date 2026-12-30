@@ -4,12 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-12-30)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`05de953`](https://github.com/stdlib-js/stdlib/commit/05de95303a8e12e7cc5c1c0d07905284e261d51f) - widen `seed`/`state` types in `random/streams/randi` [(#17417)](https://github.com/stdlib-js/stdlib/pull/17417)
+-   [`371dced`](https://github.com/stdlib-js/stdlib/commit/371dcede7b6ce04a7306829d7329f655fb27be27) - widen instance `seed`/`state` types [(#12567)](https://github.com/stdlib-js/stdlib/pull/12567)
+-   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565)
+-   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569)
+-   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570)
 -   [`cbca832`](https://github.com/stdlib-js/stdlib/commit/cbca832ed0a7783d21723ccc4eda5627fe257878) - add missing `prng` option [(#12566)](https://github.com/stdlib-js/stdlib/pull/12566)
 
 </section>
@@ -22,6 +27,12 @@
 
 <details>
 
+-   [`05de953`](https://github.com/stdlib-js/stdlib/commit/05de95303a8e12e7cc5c1c0d07905284e261d51f) - **fix:** widen `seed`/`state` types in `random/streams/randi` [(#17417)](https://github.com/stdlib-js/stdlib/pull/17417) _(by Philipp Burckhardt)_
+-   [`371dced`](https://github.com/stdlib-js/stdlib/commit/371dcede7b6ce04a7306829d7329f655fb27be27) - **fix:** widen instance `seed`/`state` types [(#12567)](https://github.com/stdlib-js/stdlib/pull/12567) _(by Philipp Burckhardt)_
+-   [`dd10ee5`](https://github.com/stdlib-js/stdlib/commit/dd10ee5859af0a0e6f71bb998832ca0786ad2053) - **fix:** add missing parameter [(#12565)](https://github.com/stdlib-js/stdlib/pull/12565) _(by Philipp Burckhardt, Athan Reines)_
+-   [`d8a4181`](https://github.com/stdlib-js/stdlib/commit/d8a41815f2e88097d4455bd8d11374ee87e6788a) - **fix:** correct private member name `_sek` to `_sep` [(#12569)](https://github.com/stdlib-js/stdlib/pull/12569) _(by Philipp Burckhardt, Athan Reines)_
+-   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - **fix:** correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570) _(by Philipp Burckhardt, Athan Reines)_
+-   [`3c34c09`](https://github.com/stdlib-js/stdlib/commit/3c34c096a27157637359fddd1069a3ab60b01342) - **refactor:** align stream constructor parameter names with documentation [(#12624)](https://github.com/stdlib-js/stdlib/pull/12624) _(by Philipp Burckhardt, Athan Reines)_
 -   [`a103b47`](https://github.com/stdlib-js/stdlib/commit/a103b474ac08bc97bfdeac4674230abc02d17ae5) - **docs:** fix descriptions [(#13696)](https://github.com/stdlib-js/stdlib/pull/13696) _(by Philipp Burckhardt)_
 -   [`cbca832`](https://github.com/stdlib-js/stdlib/commit/cbca832ed0a7783d21723ccc4eda5627fe257878) - **fix:** add missing `prng` option [(#12566)](https://github.com/stdlib-js/stdlib/pull/12566) _(by Philipp Burckhardt)_
 -   [`1eccb1f`](https://github.com/stdlib-js/stdlib/commit/1eccb1f90d38011172e465bac6b178fd815778e3) - **chore:** fix keyword [(#12410)](https://github.com/stdlib-js/stdlib/pull/12410) _(by Philipp Burckhardt)_
@@ -37,8 +48,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
 
